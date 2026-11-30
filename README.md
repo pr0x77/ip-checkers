@@ -2,8 +2,8 @@
 
 A curated list of popular IP, DNS-leak, WebRTC, browser-fingerprint, blacklist and speed-test checker websites — packaged as a ready-to-use `DOMAIN-SUFFIX` rule-set for proxy clients.
 
-[![Domains](https://img.shields.io/badge/domains-69-blue)](ip-checkers.list)
-[![Updated](https://img.shields.io/badge/updated-2026--11--04-lightgrey)](commits/main)
+[![Domains](https://img.shields.io/badge/domains-70-blue)](ip-checkers.list)
+[![Updated](https://img.shields.io/badge/updated-2026--11--30-lightgrey)](commits/main)
 
 ## Usage
 
@@ -37,7 +37,7 @@ Note: this defeats **client-side** detection via third-party checkers. If an app
 
 | Category | Domains | Examples |
 |---|---|---|
-| Whoami / IP info | 22 | 2ip, ifconfig.me, ipinfo.io, ip.sb, whoer |
+| Whoami / IP info | 23 | 2ip, ifconfig.me, ipinfo.io, ip.sb, whoer |
 | DNS leak tests | 12 | dnsleaktest, dnscheck.tools, ipleak, browserleaks, ping.space |
 | DNS propagation / tools | 8 | dnschecker.org, addr.tools, whatsmydns, intodns, he.net |
 | Browser fingerprint / WebRTC | 7 | browserscan, amiunique, iphey, EFF Cover Your Tracks |
@@ -46,7 +46,7 @@ Note: this defeats **client-side** detection via third-party checkers. If an app
 | GeoIP lookup | 4 | ip2location, geoiptool, db-ip |
 | Speed / connectivity | 8 | speedtest, fast.com, check-host.net, ping.pe |
 | HTTP echo / headers | 1 | httpbin.org |
-| **Total** | **69** | |
+| **Total** | **70** | |
 
 ## Contributing
 
